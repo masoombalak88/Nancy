@@ -267,18 +267,20 @@ class Inline:
 
             # Two-column buttons
             [
-                self.ikb(
-                    text="📚 Help",
-                    callback_data="help",
-                ),
+                last_button,
+                
                 self.ikb(
                     text="🌐 Support",
                     url=config.SUPPORT_CHAT,
                 ),
-                last_button,
             ],
 
             [
+                self.ikb(
+                    text="📚 Help",
+                    callback_data="help",
+                ),
+                
                 self.ikb(
                     text="📢 Updates",
                     url=config.SUPPORT_CHANNEL,
