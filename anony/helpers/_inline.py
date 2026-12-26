@@ -41,7 +41,6 @@ class Inline:
                     callback_data=f"controls status {chat_id}"
                 )
             ])
-
         elif timer:
             keyboard.append([
                 self.ikb(
@@ -52,11 +51,26 @@ class Inline:
 
         if not remove:
             keyboard.append([
-                self.ikb(text="▷", callback_data=f"controls resume {chat_id}"),
-                self.ikb(text="II", callback_data=f"controls pause {chat_id}"),
-                self.ikb(text="⥁", callback_data=f"controls replay {chat_id}"),
-                self.ikb(text="‣‣I", callback_data=f"controls skip {chat_id}"),
-                self.ikb(text="▢", callback_data=f"controls stop {chat_id}"),
+                self.ikb(
+                    text="▷",
+                    callback_data=f"controls resume {chat_id}"
+                ),
+                self.ikb(
+                    text="II",
+                    callback_data=f"controls pause {chat_id}"
+                ),
+                self.ikb(
+                    text="⥁",
+                    callback_data=f"controls replay {chat_id}"
+                ),
+                self.ikb(
+                    text="‣‣I",
+                    callback_data=f"controls skip {chat_id}"
+                ),
+                self.ikb(
+                    text="▢",
+                    callback_data=f"controls stop {chat_id}"
+                ),
             ])
 
         return self.ikm(keyboard)
@@ -78,7 +92,6 @@ class Inline:
                     ),
                 ]
             ]
-
         else:
             cbs = [
                 "admins",
@@ -137,7 +150,10 @@ class Inline:
         ])
 
     def play_queued(
-        self, chat_id: int, item_id: str, _text: str
+        self,
+        chat_id: int,
+        item_id: str,
+        _text: str
     ) -> types.InlineKeyboardMarkup:
 
         return self.ikm([
@@ -150,16 +166,19 @@ class Inline:
         ])
 
     def queue_markup(
-        self, chat_id: int, _text: str, playing: bool
+        self,
+        chat_id: int,
+        _text: str,
+        playing: bool
     ) -> types.InlineKeyboardMarkup:
 
-        _action = "pause" if playing else "resume"
+        action = "pause" if playing else "resume"
 
         return self.ikm([
             [
                 self.ikb(
                     text=_text,
-                    callback_data=f"controls {_action} {chat_id} q"
+                    callback_data=f"controls {action} {chat_id} q"
                 )
             ]
         ])
@@ -207,61 +226,56 @@ class Inline:
         ])
 
     # ==========================================
-    #              NANCY START UI
+    #           NANCY PREMIUM START UI
     # ==========================================
 
     def start_key(
-        self, lang: dict, private: bool = False
+        self,
+        lang: dict,
+        private: bool = False
     ) -> types.InlineKeyboardMarkup:
 
-        rows = [
+        last_button = (
+            self.ikb(
+                text="👑 Owner",
+                url="https://t.me/II_SPOTIFY_BOT",
+            )
+            if private
+            else self.ikb(
+                text="🌍 Language",
+                callback_data="language",
+            )
+        )
 
-            # Add Nancy to Group
+        rows = [
+            # Full-width Add Group button
             [
                 self.ikb(
-                    text="🎧 Add Nancy to Your Group",
+                    text="➕ Add Nancy to Your Group",
                     url=f"https://t.me/{app.username}?startgroup=true",
                 )
             ],
 
-            # Help Menu
+            # Two-column buttons
             [
                 self.ikb(
-                    text="📚 Help & Commands",
+                    text="📚 Help",
                     callback_data="help",
-                )
-            ],
-
-            # Support and Updates
-            [
+                ),
                 self.ikb(
                     text="🌐 Support",
                     url=config.SUPPORT_CHAT,
                 ),
+            ],
+
+            [
                 self.ikb(
                     text="📢 Updates",
                     url=config.SUPPORT_CHANNEL,
                 ),
+                last_button,
             ],
         ]
-
-        # Private Chat Buttons
-        if private:
-            rows.append([
-                self.ikb(
-                    text="👑 Owner",
-                    url="https://t.me/II_SPOTIFY_BOT",
-                )
-            ])
-
-        # Group Chat Buttons
-        else:
-            rows.append([
-                self.ikb(
-                    text="🌍 Change Language",
-                    callback_data="language",
-                )
-            ])
 
         return self.ikm(rows)
 
