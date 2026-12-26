@@ -106,7 +106,7 @@
     "restarting": "Restarting...",
     "restarted": "Restart in progress. Don't worry, it'll only take a few seconds… maybe.",
     "start_pm": "╭━━━「 𝐍ᴀ֟፝ؖ۬ͷƈყ➫‌𝐌ᴜꜱɪᴄ 」━━━╮\n\nʜᴇʏ {0} 👋\n\nᴡᴇʟᴄᴏᴍᴇ ᴛᴏ {1} 💜\n\nɪ'ᴍ ʏᴏᴜʀ ᴘʀᴇᴍɪᴜᴍ ᴛᴇʟᴇɢʀᴀᴍ\nᴠᴏɪᴄᴇ ᴄʜᴀᴛ ᴍᴜsɪᴄ ᴀssɪsᴛᴀɴᴛ.\n\n✦ ʜɪɢʜ ǫᴜᴀʟɪᴛʏ ᴀᴜᴅɪᴏ\n✦ ғᴀsᴛ ᴍᴜsɪᴄ sᴛʀᴇᴀᴍɪɴɢ\n✦ ʏᴏᴜᴛᴜʙᴇ ᴍᴜsɪᴄ sᴇᴀʀᴄʜ\n✦ ᴘᴏᴡᴇʀғᴜʟ ᴠᴏɪᴄᴇ ᴄʜᴀᴛ ᴄᴏɴᴛʀᴏʟs\n\n╰━━━━━━━━━━━━━━━━━━╯\n\n💜 ᴍᴀᴅᴇ ғᴏʀ ᴍᴜsɪᴄ ʟᴏᴠᴇʀs",
-    "start_gp": "🎧 ʜᴇʏ ᴇᴠᴇʀʏᴏɴᴇ!\n\n💜 ɪ'ᴍ {0}.\n\nʏᴏᴜʀ ɢʀᴏᴜᴘ's ᴘᴇʀsᴏɴᴀʟ ᴍᴜsɪᴄ ᴘʟᴀʏᴇʀ.\n\n✦ ʜɪɢʜ ǫᴜᴀʟɪᴛʏ ᴍᴜsɪᴄ\n✦ ғᴀsᴛ ᴠᴏɪᴄᴇ ᴄʜᴀᴛ sᴛʀᴇᴀᴍɪɴɢ\n✦ sɪᴍᴘʟᴇ ᴍᴜsɪᴄ ᴄᴏɴᴛʀᴏʟs\n\nᴜsᴇ /help ᴛᴏ ᴇxᴘʟᴏʀᴇ ᴍʏ ғᴇᴀᴛᴜʀᴇs 💜"
+    "start_gp": "🎧 ʜᴇʏ ᴇᴠᴇʀʏᴏɴᴇ!\n\n💜 ɪ'ᴍ {0}.\n\nʏᴏᴜʀ ɢʀᴏᴜᴘ's ᴘᴇʀsᴏɴᴀʟ ᴍᴜsɪᴄ ᴘʟᴀʏᴇʀ.\n\n✦ ʜɪɢʜ ǫᴜᴀʟɪᴛʏ ᴍᴜsɪᴄ\n✦ ғᴀsᴛ ᴠᴏɪᴄᴇ ᴄʜᴀᴛ sᴛʀᴇᴀᴍɪɴɢ\n✦ sɪᴍᴘʟᴇ ᴍᴜsɪᴄ ᴄᴏɴᴛʀᴏʟs\n\nᴜsᴇ /help ᴛᴏ ᴇxᴘʟᴏʀᴇ ᴍʏ ғᴇᴀᴛᴜʀᴇs 💜",
     "start_settings": "<u><b>{0} settings</b></u>\n\nClick the buttons below to change this chat's current settings.",
     "stats_fetching": "Fetching stats...",
     "stats_sudo": "\n\n<b>Modules:</b> {0}\n<b>Platform:</b> {1}\n<b>Ram usage:</b> <code>{2}MB | {3}GB</code>\n<b>CPU usage:</b> <code>{4}% ({5} cores)</code>\n<b>Storage:</b> <code>{6}GB | {7}GB</code>\n\n<b>Python:</b> <code>v{8}</code>\n<b>Pyrogram:</b> <code>v{9}</code>\n<b>PyTgCalls:</b> <code>v{10}</code>",
