@@ -14,7 +14,7 @@ OWNERS = [
     "https://t.me/Kartike_Rai",
 ]
 
-owner_cycle = intertools.cycle(OWNERS)
+owner_cycle = itertools.cycle(OWNERS)
 
 class Inline:
     def __init__(self):
