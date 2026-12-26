@@ -2,12 +2,19 @@
 # Copyright (c) 2025 AnonymousX1025
 # Licensed under the MIT License.
 # This file is part of AnonXMusic
-
+import itertools
 from pyrogram import types
 
 from anony import app, config, lang
 from anony.core.lang import lang_codes
 
+OWNERS = [
+    "https://t.me/ShadowVikky",
+    "https://t.me/Its_Deep_Ydv",
+    "https://t.me/Kartike_Rai",
+]
+
+owner_cycle = intertools.cycle(OWNERS)
 
 class Inline:
     def __init__(self):
@@ -235,10 +242,12 @@ class Inline:
         private: bool = False
     ) -> types.InlineKeyboardMarkup:
 
+        owner_url = next(owner_cycle)
+
         last_button = (
             self.ikb(
-                text="👑 Owner",
-                url="https://t.me/II_SPOTIFY_BOT",
+                text="❍ᴡɴᴇꝛ",
+                url=owner_url,
             )
             if private
             else self.ikb(
@@ -266,6 +275,7 @@ class Inline:
                     text="🌐 Support",
                     url=config.SUPPORT_CHAT,
                 ),
+                last_button,
             ],
 
             [
@@ -273,7 +283,6 @@ class Inline:
                     text="📢 Updates",
                     url=config.SUPPORT_CHANNEL,
                 ),
-                last_button,
             ],
         ]
 
